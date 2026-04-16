@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "chatwork": {
+      "command": "node",
+      "args": ["d:/laragon/mcp-chatwork/dist/index.js"],
+      "env": {
+        "CHATWORK_API_TOKEN": "0b4517bc44e82fd3a20322b7ef52ab07"
+      }
+    }
+  }
+}
